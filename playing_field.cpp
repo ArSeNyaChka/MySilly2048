@@ -40,9 +40,9 @@ PlayingField &PlayingField::operator=(const PlayingField &pf) {
 
     int **new_field = new int*[m_size];
     for (int i = 0; i < m_size; i++) {
-        m_field[i] = new int[m_size];
+        new_field[i] = new int[m_size];
         for (int j = 0; j < m_size; j++)
-            m_field[i][j] = pf.m_field[i][j];
+            new_field[i][j] = pf.m_field[i][j];
     }
 
     for (int i = 0; i < m_size; i++)
